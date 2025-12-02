@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>홈 - 방 목록</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <!-- 🔹 홈 카드도 살짝 키움: max-width 1000 + width 80vw + padding 28px -->
+    <main
+      class="card center"
+      style="
+        max-width: 1000px;
+        width: 80vw;
+        padding: 28px;
+      "
+    >
+      <header
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          width: 100%;
+          margin-bottom: 12px;
+        "
+      >
+        <div>
+          <h1 id="welcome" style="margin-bottom: 6px; font-size: 24px;">
+            방 목록
+          </h1>
+          <p
+            class="muted"
+            id="userInfo"
+            style="font-size: 13px;"
+          ></p>
+        </div>
+
+        <!-- 🔹 버튼들을 세로로 배치하고 간격 확보 -->
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 8px;
+          "
+        >
+          <button
+            id="btnCreateRoom"
+            class="btn-primary"
+            style="min-width: 120px;"
+          >
+            방 만들기
+          </button>
+          <a
+            id="logout"
+            class="link"
+            href="#"
+            style="font-size: 14px;"
+          >
+            로그아웃
+          </a>
+        </div>
+      </header>
+
+      <section style="margin-top: 10px; width: 100%;">
+        <table
+          style="
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+          "
+        >
+          <thead>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <th
+                style="
+                  text-align: left;
+                  padding: 10px 8px;
+                "
+              >
+                방 제목
+              </th>
+              <th
+                style="
+                  text-align: center;
+                  padding: 10px 8px;
+                "
+              >
+                참여 인원
+              </th>
+              <th
+                style="
+                  text-align: center;
+                  padding: 10px 8px;
+                "
+              >
+                참여 가능
+              </th>
+              <th
+                style="
+                  text-align: center;
+                  padding: 10px 8px;
+                "
+              >
+                접속
+              </th>
+            </tr>
+          </thead>
+          <tbody id="roomTbody"></tbody>
+        </table>
+        <p
+          id="noRoomsMsg"
+          class="muted"
+          style="margin-top: 14px; font-size: 13px; display: none;"
+        >
+          현재 생성된 방이 없습니다. “방 만들기”로 새 방을 만들어
+          보세요.
+        </p>
+      </section>
+    </main>
+
+    <script src="/js/home.js"></script>
+  </body>
+</html>

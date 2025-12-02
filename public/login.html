@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>로그인</title>
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>로그인</h1>
+
+    <form>
+      <label>ID</label>
+      <input class="input" name="id" type="text" required />
+
+      <label class="mt-12">PW</label>
+      <input class="input" name="password" type="password" required />
+
+      <button class="btn-primary mt-18" type="submit">로그인</button>
+    </form>
+
+    <p class="muted mt-12">계정이 없다면? <a class="link" href="/register">회원가입</a></p>
+  </main>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>회원가입</title>
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>회원가입</h1>
+
+    <form>
+      <label>ID</label>
+      <div class="row">
+        <input id="regId" name="id" class="input" type="text" required />
+        <button id="dupBtn" class="btn-outline" type="button">중복확인</button>
+      </div>
+      <small id="dupMsg" class="muted"></small>
+
+      <label class="mt-12">이름(선택)</label>
+      <input class="input" name="name" type="text" placeholder="홍길동" />
+
+      <label class="mt-12">PW</label>
+      <input id="pw1" class="input" name="pw1" type="password" required />
+
+      <label class="mt-12">PW 확인</label>
+      <input id="pw2" class="input" name="pw2" type="password" required />
+      <small id="pwMsg" class="muted"></small>
+
+      <button id="submitBtn" class="btn-primary mt-18" type="submit" disabled>회원가입</button>
+    </form>
+
+    <p class="muted mt-12">이미 계정이 있다면? <a class="link" href="/login">로그인</a></p>
+  </main>
+
+  <script src="/js/register.js"></script>
+</body>
+</html>
